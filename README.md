@@ -81,7 +81,7 @@
 ### 👹 Let's play DOOM together
 
 <p align="center">
-  <img src="doom/frames/frame-000002.png" width="640" alt="Current DOOM frame"/>
+  <img src="doom/frames/frame-000003.png" width="640" alt="Current DOOM frame"/>
 </p>
 
 <p align="center">
