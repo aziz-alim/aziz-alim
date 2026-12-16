@@ -74,3 +74,36 @@
 [AWS EC2 deploy](https://github.com/aziz-alim/aws-ec2-static-deployment)
 
 </details>
+
+---
+
+<!-- DOOM:START -->
+### 👹 Let's play DOOM together
+
+<p align="center">
+  <img src="doom/frames/frame-000002.png" width="640" alt="Current DOOM frame"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/aziz-alim/aziz-alim/issues/new?title=doom%7Cstrafe_left&body=Just%20press%20%2A%2ACreate%2A%2A%20%E2%80%94%20you%20don%27t%20need%20to%20write%20anything.%0A%0AA%20GitHub%20Action%20will%20play%20your%20move%20and%20update%20the%20README%20in%20about%20a%20minute.">⏪ Strafe left</a> &nbsp;·&nbsp; <a href="https://github.com/aziz-alim/aziz-alim/issues/new?title=doom%7Cforward&body=Just%20press%20%2A%2ACreate%2A%2A%20%E2%80%94%20you%20don%27t%20need%20to%20write%20anything.%0A%0AA%20GitHub%20Action%20will%20play%20your%20move%20and%20update%20the%20README%20in%20about%20a%20minute.">⬆️ Forward</a> &nbsp;·&nbsp; <a href="https://github.com/aziz-alim/aziz-alim/issues/new?title=doom%7Cstrafe_right&body=Just%20press%20%2A%2ACreate%2A%2A%20%E2%80%94%20you%20don%27t%20need%20to%20write%20anything.%0A%0AA%20GitHub%20Action%20will%20play%20your%20move%20and%20update%20the%20README%20in%20about%20a%20minute.">⏩ Strafe right</a><br/>
+<a href="https://github.com/aziz-alim/aziz-alim/issues/new?title=doom%7Cturn_left&body=Just%20press%20%2A%2ACreate%2A%2A%20%E2%80%94%20you%20don%27t%20need%20to%20write%20anything.%0A%0AA%20GitHub%20Action%20will%20play%20your%20move%20and%20update%20the%20README%20in%20about%20a%20minute.">↩️ Turn left 45°</a> &nbsp;·&nbsp; <a href="https://github.com/aziz-alim/aziz-alim/issues/new?title=doom%7Cback&body=Just%20press%20%2A%2ACreate%2A%2A%20%E2%80%94%20you%20don%27t%20need%20to%20write%20anything.%0A%0AA%20GitHub%20Action%20will%20play%20your%20move%20and%20update%20the%20README%20in%20about%20a%20minute.">⬇️ Back</a> &nbsp;·&nbsp; <a href="https://github.com/aziz-alim/aziz-alim/issues/new?title=doom%7Cturn_right&body=Just%20press%20%2A%2ACreate%2A%2A%20%E2%80%94%20you%20don%27t%20need%20to%20write%20anything.%0A%0AA%20GitHub%20Action%20will%20play%20your%20move%20and%20update%20the%20README%20in%20about%20a%20minute.">↪️ Turn right 45°</a><br/>
+<a href="https://github.com/aziz-alim/aziz-alim/issues/new?title=doom%7Cfire&body=Just%20press%20%2A%2ACreate%2A%2A%20%E2%80%94%20you%20don%27t%20need%20to%20write%20anything.%0A%0AA%20GitHub%20Action%20will%20play%20your%20move%20and%20update%20the%20README%20in%20about%20a%20minute.">🔫 Fire</a> &nbsp;·&nbsp; <a href="https://github.com/aziz-alim/aziz-alim/issues/new?title=doom%7Cuse&body=Just%20press%20%2A%2ACreate%2A%2A%20%E2%80%94%20you%20don%27t%20need%20to%20write%20anything.%0A%0AA%20GitHub%20Action%20will%20play%20your%20move%20and%20update%20the%20README%20in%20about%20a%20minute.">🚪 Use / open</a>
+</p>
+
+<p align="center"><sub><b>Map:</b> MAP01 &nbsp;|&nbsp; <b>Health:</b> 100 &nbsp;|&nbsp; <b>Kills:</b> 0 &nbsp;|&nbsp; <b>Moves:</b> 0 &nbsp;|&nbsp; <b>Deaths:</b> 0 &nbsp;|&nbsp; <b>Levels cleared:</b> 0</sub><br/><sub><i>A new game has started.</i></sub></p>
+
+Click a move → GitHub opens an issue → press **Create** → a GitHub Action replays the game in
+[ViZDoom](https://github.com/Farama-Foundation/ViZDoom), applies your move and commits the new frame.
+Everyone plays the **same** game. Runs on [Freedoom](https://freedoom.github.io/).
+
+<details>
+<summary>Last moves & top players</summary>
+
+| When (UTC) | Move | Player |
+|---|---|---|
+| – | – | – |
+
+**Top players:** nobody yet — be the first!
+
+</details>
+<!-- DOOM:END -->
